@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F4F4F4" android:pathData="M0,0H200V200H0Z" />
+    <path android:fillColor="#DCDFE4" android:pathData="M52,166 C52,161 148,161 148,166 C148,171 52,171 52,166 Z" />
+    <!-- Back handle -->
+    <path android:fillColor="#C5BFB4" android:pathData="M78,70 C78,34 122,34 122,70 L114,70 C114,44 86,44 86,70 Z" />
+    <!-- Tote bag body -->
+    <path android:fillColor="#EAE5DC" android:pathData="M48,70 H152 L144,164 Q143,168 138,168 H62 Q57,168 56,164 Z" />
+    <path android:fillColor="#DDD6CA" android:pathData="M48,70 H152 V82 H48 Z" />
+    <!-- Front handle -->
+    <path android:fillColor="#1F2937" android:pathData="M74,70 C74,28 126,28 126,70 L118,70 C118,38 82,38 82,70 Z" />
+    <!-- Minimalist DSCE emblem -->
+    <path android:fillColor="#1F2937" android:pathData="M80,104 H120 V132 H80 Z" />
+    <path android:fillColor="#EAE5DC" android:pathData="M86,112 H114 V115 H86 Z M90,120 H110 V123 H90 Z" />
+</vector>

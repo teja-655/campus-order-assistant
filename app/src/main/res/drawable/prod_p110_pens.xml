@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F4F4F4" android:pathData="M0,0H200V200H0Z" />
+    <path android:fillColor="#DCDFE4" android:pathData="M42,164 C42,160 158,160 158,164 C158,169 42,169 42,164 Z" />
+    <!-- Pen sleeve box -->
+    <path android:fillColor="#FFFFFF" android:pathData="M44,102 H156 V162 H44 Z" />
+    <path android:fillColor="#111111" android:pathData="M44,102 H156 V118 H44 Z" />
+    <!-- 5 matte black pens -->
+    <path android:fillColor="#1E232A" android:pathData="M56,42 H66 V148 H56 Z" />
+    <path android:fillColor="#2D333D" android:pathData="M76,38 H86 V148 H76 Z" />
+    <path android:fillColor="#1E232A" android:pathData="M95,34 H105 V148 H95 Z" />
+    <path android:fillColor="#2D333D" android:pathData="M114,38 H124 V148 H114 Z" />
+    <path android:fillColor="#1E232A" android:pathData="M134,42 H144 V148 H134 Z" />
+    <!-- Silver clips & tips -->
+    <path android:fillColor="#B9C0CC" android:pathData="M59,48 H63 V76 H59 Z M79,44 H83 V72 H79 Z M98,40 H102 V68 H98 Z M117,44 H121 V72 H117 Z M137,48 H141 V76 H137 Z" />
+    <path android:fillColor="#5B62F4" android:pathData="M56,96 H66 V100 H56 Z M76,96 H86 V100 H76 Z M95,96 H105 V100 H95 Z M114,96 H124 V100 H114 Z M134,96 H144 V100 H134 Z" />
+    <!-- Label -->
+    <path android:fillColor="#D4D7DD" android:pathData="M62,130 H138 V135 H62 Z M74,141 H126 V145 H74 Z" />
+</vector>

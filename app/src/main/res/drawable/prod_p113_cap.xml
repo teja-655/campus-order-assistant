@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F4F4F4" android:pathData="M0,0H200V200H0Z" />
+    <path android:fillColor="#DCDFE4" android:pathData="M42,146 C42,141 158,141 158,146 C158,151 42,151 42,146 Z" />
+    <!-- Crown of cap -->
+    <path android:fillColor="#1B2A4A" android:pathData="M48,112 C48,66 80,54 104,54 C128,54 152,70 152,112 Z" />
+    <!-- Seam highlight -->
+    <path android:fillColor="#273C69" android:pathData="M100,54 L106,112 H112 L104,54 Z" />
+    <!-- Top button -->
+    <path android:fillColor="#111827" android:pathData="M96,49 H108 V55 H96 Z" />
+    <!-- Curved visor brim -->
+    <path android:fillColor="#111D36" android:pathData="M48,112 C62,102 128,104 166,124 C150,136 96,136 48,116 Z" />
+    <!-- Embroidered DSCE crest -->
+    <path android:fillColor="#F8FAFC" android:pathData="M80,78 H102 V94 H80 Z" />
+    <path android:fillColor="#5B62F4" android:pathData="M84,82 H98 V90 H84 Z" />
+</vector>

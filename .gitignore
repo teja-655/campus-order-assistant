@@ -1,0 +1,22 @@
+# Gradle & Android build outputs
+*.iml
+.gradle/
+build/
+app/build/
+local.properties
+.cxx/
+.kotlin/
+captures/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.ipr
+*.iws
+
+# Packaged binaries & OS files
+*.apk
+*.ap_
+*.aab
+*.dex
+.DS_Store
+Thumbs.db

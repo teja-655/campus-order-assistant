@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Studio background -->
+    <path android:fillColor="#F4F4F4" android:pathData="M0,0H200V200H0Z" />
+    <!-- Soft shadow -->
+    <path android:fillColor="#DCDFE4" android:pathData="M56,166 C56,162 144,162 144,166 C144,171 56,171 56,166 Z" />
+    <!-- Calculator body -->
+    <path android:fillColor="#22262E" android:pathData="M58,34 H142 Q150,34 150,42 V158 Q150,166 142,166 H58 Q50,166 50,158 V42 Q50,34 58,34 Z" />
+    <!-- Metallic bezel top -->
+    <path android:fillColor="#343B46" android:pathData="M58,38 H142 Q146,38 146,42 V78 H54 V42 Q54,38 58,38 Z" />
+    <!-- LCD Screen -->
+    <path android:fillColor="#DCE7DC" android:pathData="M62,46 H138 V72 H62 Z" />
+    <!-- Screen text bars -->
+    <path android:fillColor="#3A4A3E" android:pathData="M68,53 H102 V56 H68 Z" />
+    <path android:fillColor="#1E2B22" android:pathData="M96,62 H132 V67 H96 Z" />
+    <!-- Solar cell strip -->
+    <path android:fillColor="#4E3F35" android:pathData="M110,41 H136 V44 H110 Z" />
+    <!-- Function keypad dots -->
+    <path android:fillColor="#4E5868" android:pathData="M62,86 H76 V94 H62 Z M82,86 H96 V94 H82 Z M104,86 H118 V94 H104 Z M124,86 H138 V94 H124 Z" />
+    <path android:fillColor="#4E5868" android:pathData="M62,100 H76 V108 H62 Z M82,100 H96 V108 H82 Z M104,100 H118 V108 H104 Z M124,100 H138 V108 H124 Z" />
+    <!-- Number keys -->
+    <path android:fillColor="#E9ECF0" android:pathData="M62,116 H78 V126 H62 Z M84,116 H100 V126 H84 Z M106,116 H122 V126 H106 Z" />
+    <path android:fillColor="#E9ECF0" android:pathData="M62,132 H78 V142 H62 Z M84,132 H100 V142 H84 Z M106,132 H122 V142 H106 Z" />
+    <path android:fillColor="#E9ECF0" android:pathData="M62,148 H78 V158 H62 Z M84,148 H100 V158 H84 Z M106,148 H122 V158 H106 Z" />
+    <!-- Accent equals / AC keys -->
+    <path android:fillColor="#5B62F4" android:pathData="M126,116 H138 V126 H126 Z" />
+    <path android:fillColor="#3A4250" android:pathData="M126,132 H138 V158 H126 Z" />
+</vector>

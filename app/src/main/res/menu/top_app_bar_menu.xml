@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_audit_log"
+        android:title="@string/menu_audit_log"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_clear_chat"
+        android:title="@string/menu_clear_chat"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_reset_demo"
+        android:title="@string/menu_reset_demo"
+        app:showAsAction="never" />
+</menu>

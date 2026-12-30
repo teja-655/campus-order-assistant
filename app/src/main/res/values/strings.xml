@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Campus Order Assistant</string>
+    <string name="app_subtitle">1BAIL306 Java OOP • DSCE AIML</string>
+    <string name="discover_title">Discover</string>
+    <string name="discover_subtitle">Campus Essentials</string>
+    <string name="hint_chat_input">Ask anything: budget, compare, order, track…</string>
+    <string name="hint_search_catalog">Search 15 campus essentials…</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_assistant">AI Chat</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_orders">Orders</string>
+    <string name="menu_audit_log">Audit Log</string>
+    <string name="menu_clear_chat">Clear AI Chat</string>
+    <string name="menu_reset_demo">Reset Demo Data</string>
+    <string name="orders_summary_count">Active: %1$d | Total: %2$d</string>
+    <string name="orders_summary_total">Rs. %1$.0f</string>
+</resources>

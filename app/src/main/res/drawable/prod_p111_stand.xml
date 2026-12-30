@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F4F4F4" android:pathData="M0,0H200V200H0Z" />
+    <path android:fillColor="#DCDFE4" android:pathData="M36,156 C36,151 164,151 164,156 C164,162 36,162 36,156 Z" />
+    <!-- Aluminum base -->
+    <path android:fillColor="#9CA3AF" android:pathData="M40,144 H160 L152,152 H48 Z" />
+    <!-- Support struts -->
+    <path android:fillColor="#6B7280" android:pathData="M114,88 L128,144 H120 L106,92 Z" />
+    <path android:fillColor="#6B7280" android:pathData="M78,108 L66,144 H74 L86,110 Z" />
+    <!-- Tilted aluminum top deck -->
+    <path android:fillColor="#D1D5DB" android:pathData="M42,126 L138,62 L156,70 L60,134 Z" />
+    <path android:fillColor="#B3BAC4" android:pathData="M42,126 L60,134 L62,140 L40,132 Z" />
+    <!-- Rubber grip pads -->
+    <path android:fillColor="#22262E" android:pathData="M56,118 L70,108 L75,111 L61,121 Z M120,76 L134,66 L139,69 L125,79 Z" />
+</vector>

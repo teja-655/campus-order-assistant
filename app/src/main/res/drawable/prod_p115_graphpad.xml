@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F4F4F4" android:pathData="M0,0H200V200H0Z" />
+    <path android:fillColor="#DCDFE4" android:pathData="M52,166 C52,162 148,162 148,166 C148,171 52,171 52,166 Z" />
+    <!-- Pad backing -->
+    <path android:fillColor="#374151" android:pathData="M56,42 H144 V162 H56 Z" />
+    <!-- White grid sheet -->
+    <path android:fillColor="#FFFFFF" android:pathData="M58,48 H142 V156 H58 Z" />
+    <!-- Top binding strip -->
+    <path android:fillColor="#111827" android:pathData="M56,34 H144 V50 H56 Z" />
+    <!-- Graph grid lines -->
+    <path android:fillColor="#CBD5E1" android:pathData="M74,54 H76 V150 H74 Z M92,54 H94 V150 H92 Z M110,54 H112 V150 H110 Z M128,54 H130 V150 H128 Z" />
+    <path android:fillColor="#CBD5E1" android:pathData="M64,70 H136 V72 H64 Z M64,90 H136 V92 H64 Z M64,110 H136 V112 H64 Z M64,130 H136 V132 H64 Z" />
+    <!-- Drawn flowchart boxes -->
+    <path android:fillColor="#5B62F4" android:pathData="M82,76 H118 V88 H82 Z M82,116 H118 V128 H82 Z" />
+    <path android:fillColor="#1E293B" android:pathData="M99,88 H101 V116 H99 Z" />
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F4F4F4" android:pathData="M0,0H200V200H0Z" />
+    <path android:fillColor="#DCDFE4" android:pathData="M62,166 C62,162 138,162 138,166 C138,171 62,171 62,166 Z" />
+    <!-- Power bank body -->
+    <path android:fillColor="#1F242D" android:pathData="M66,38 H134 Q142,38 142,46 V154 Q142,162 134,162 H66 Q58,162 58,154 V46 Q58,38 66,38 Z" />
+    <path android:fillColor="#2D3440" android:pathData="M66,42 H134 V116 H66 Z" />
+    <!-- Ports on top edge -->
+    <path android:fillColor="#111111" android:pathData="M78,38 H94 V42 H78 Z M106,38 H122 V42 H106 Z" />
+    <!-- LED indicators -->
+    <path android:fillColor="#22C55E" android:pathData="M90,58 H94 V62 H90 Z M97,58 H101 V62 H97 Z M104,58 H108 V62 H104 Z M111,58 H115 V62 H111 Z" />
+    <!-- Lightning bolt icon -->
+    <path android:fillColor="#E5E7EB" android:pathData="M104,76 L91,98 H101 L96,114 L110,92 H100 Z" />
+</vector>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#111111</color>
+    <color name="primary_dark">#000000</color>
+    <color name="secondary">#5B62F4</color>
+    <color name="ai_accent">#5B62F4</color>
+    <color name="ai_accent_bg">#EEF0FF</color>
+
+    <color name="surface_bg">#F6F6F6</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="product_tile_bg">#F4F4F4</color>
+    <color name="border_subtle">#E7E7E7</color>
+
+    <color name="user_bubble">#111111</color>
+    <color name="bot_bubble">#FFFFFF</color>
+    <color name="trace_bubble">#F0F4F1</color>
+    <color name="trace_text">#1F5132</color>
+
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#7A7A7A</color>
+    <color name="text_muted">#A0A0A0</color>
+
+    <color name="status_placed">#111111</color>
+    <color name="status_shipped">#D97706</color>
+    <color name="status_delivered">#16A34A</color>
+    <color name="status_cancelled">#DC2626</color>
+    <color name="status_refunded">#6D28D9</color>
+</resources>

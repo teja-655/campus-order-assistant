@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F4F4F4" android:pathData="M0,0H200V200H0Z" />
+    <path android:fillColor="#DCDFE4" android:pathData="M52,166 C52,162 148,162 148,166 C148,171 52,171 52,166 Z" />
+    <!-- Pages side -->
+    <path android:fillColor="#FFFFFF" android:pathData="M62,38 H144 V162 H62 Z" />
+    <path android:fillColor="#CBD5E1" android:pathData="M138,40 H144 V160 H138 Z" />
+    <!-- Hardcover -->
+    <path android:fillColor="#1E3A5F" android:pathData="M54,34 H136 Q140,34 140,38 V158 Q140,162 136,162 H54 Z" />
+    <!-- Spine -->
+    <path android:fillColor="#13263E" android:pathData="M54,34 H66 V162 H54 Z" />
+    <!-- Graph/Tree icon lines on cover -->
+    <path android:fillColor="#93C5FD" android:pathData="M100,66 L82,92 H87 L102,70 Z M104,66 L122,92 H117 L102,70 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M96,60 H108 V70 H96 Z M76,90 H88 V100 H76 Z M116,90 H128 V100 H116 Z" />
+    <!-- Title stripes -->
+    <path android:fillColor="#E2E8F0" android:pathData="M78,118 H126 V123 H78 Z M84,129 H120 V133 H84 Z" />
+</vector>
